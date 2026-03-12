@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RoomAI — AI Interior Design Platform
 
 A full-stack AI-powered room redesign application with a **React** frontend and **Django 4.2 + DRF** API backend.
@@ -171,3 +172,6 @@ All styling uses CSS custom properties in `frontend/src/index.css` — no utilit
 ## License
 
 MIT
+=======
+# AI_room_enhancer
+>>>>>>> c91169817f289cbddb9f11b8df5d1c93b72e4486
