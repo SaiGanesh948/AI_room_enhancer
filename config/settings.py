@@ -141,5 +141,5 @@ INTERNAL_IPS = ["127.0.0.1"]
 
 AI_API_KEY = os.environ.get("AI_API_KEY", "")
 
-HF_API_TOKEN = os.getenv("HF_API_TOKEN")
+HF_TOKEN = os.getenv("HF_TOKEN")
 STABILITY_API_KEY = os.getenv("STABILITY_API_KEY", "")

@@ -3,7 +3,7 @@ import requests
 import base64
 from PIL import Image
 
-HF_API_TOKEN = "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" # from .env
+HF_API_TOKEN = os.getenv("HF_API_TOKEN") # from .env
 
 def test_blip():
     print("Testing BLIP with JSON payload...")

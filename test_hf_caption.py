@@ -2,7 +2,7 @@ import os
 import requests
 from PIL import Image
 
-HF_API_TOKEN = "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"
+HF_API_TOKEN = os.getenv("HF_API_TOKEN")
 
 def test_caption():
     img = Image.new('RGB', (512, 512), color='blue') 

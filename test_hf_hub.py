@@ -2,7 +2,7 @@ import os
 from PIL import Image
 from huggingface_hub import InferenceClient
 
-HF_API_TOKEN = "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" # from .env
+HF_API_TOKEN = os.getenv("HF_API_TOKEN") # from .env
 
 def test_model(model_id, prompt):
     print(f"Testing {model_id} with InferenceClient...")

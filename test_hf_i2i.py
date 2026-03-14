@@ -4,7 +4,7 @@ from PIL import Image
 import base64
 import json
 
-HF_API_TOKEN = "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" # from .env
+HF_API_TOKEN = os.getenv("HF_API_TOKEN") # from .env
 
 def test_model(model_id, prompt):
     API_URL = f"https://router.huggingface.co/hf-inference/models/{model_id}"
