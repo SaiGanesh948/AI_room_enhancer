@@ -8,6 +8,7 @@ __pycache__/
 # Django
 *.log
 db.sqlite3
+<<<<<<< HEAD
 /staticfiles/
 
 # Node
@@ -15,3 +16,13 @@ node_modules/
 theme/node_modules/
 
 theme/static/css/dist/
+=======
+media/
+
+# Node / React
+node_modules/
+frontend/node_modules/
+
+# Environment secrets
+.env
+>>>>>>> 9ae24ab59ec8c6bdfa1e238b503c1b7da900bc81
